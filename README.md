@@ -1,5 +1,5 @@
-[![Build Status](https://travis-ci.org/burke-software/django-mass-edit.svg?branch=master)](https://travis-ci.org/burke-software/django-mass-edit)
-[![Coverage Status](https://coveralls.io/repos/burke-software/django-mass-edit/badge.svg?branch=master&service=github)](https://coveralls.io/github/burke-software/django-mass-edit?branch=master)
+[![Build Status](https://travis-ci.org/burke-software/writeups.svg?branch=master)](https://travis-ci.org/burke-software/writeups)
+[![Coverage Status](https://coveralls.io/repos/burke-software/writeups/badge.svg?branch=master&service=github)](https://coveralls.io/github/burke-software/writeups?branch=master)
 
 From Stanislaw Adaszewski's [blog](http://algoholic.eu/django-mass-change-admin-site-extension/ ). 
 I've fixed bugs and made changes to make it a production friendly drop-in Django app for bulk changes in Django's 
@@ -8,9 +8,9 @@ admin interface.
 Check off what you want to edit in list view then choose mass edit from the actions menu. 
 Image was taken using Grappelli
 
-![Alt text](https://raw.github.com/burke-software/django-mass-edit/master/doc/screenshot9.png)
+![Alt text](https://raw.github.com/burke-software/writeups/master/doc/screenshot9.png)
 
-# Features
+# writeups
 - Drop in app, works with all models in admin
 - Doesn't allow users to edit unique and read only fields
 - Attempts to detect and show users errors
@@ -22,7 +22,7 @@ Image was taken using Grappelli
 
 # Installation
 
-1. `pip install django-mass-edit`
+1. `pip install writeups`
 2. In `settings.py`, add `massadmin` to `INSTALLED_APPS`
 3. Add `path('admin/', include('massadmin.urls')),` to `urls.py` before `admin.site.urls` line 
 
@@ -74,7 +74,7 @@ class MyModelAdmin(MassEditMixin, admin.ModelAdmin):
 
 ### Session-based URLs
 
-Django-mass-edit will keep IDs for selected objects in URL, e.g:
+writeups will keep IDs for selected objects in URL, e.g:
 ```
 /admin/myapp/mymodel-masschange/1,2,3,4,5/
 ```
